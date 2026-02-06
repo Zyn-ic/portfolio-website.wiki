@@ -17,7 +17,7 @@ Learn how to make this portfolio your own without touching complex code.
 - Configuring Contact Info (`contact.json`)
 - Dynamic Timezone Setup
 
-### 🖼️ [Assets & Media](Assets-and-Media)
+### 🖼️ [Assets & Media](https://github.com/Zyn-ic/portfolio-website/wiki/Assets-&-Media-Management)
 Guidelines for managing images and media assets.
 - Profile Picture
 - Project Screenshots
