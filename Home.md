@@ -4,13 +4,13 @@ This wiki contains comprehensive documentation for the Open Source Portfolio Web
 
 ## 📚 Documentation Index
 
-### 🚀 [Getting Started](Getting-Started)
+### 🚀 [Getting Started](https://github.com/Zyn-ic/portfolio-website/wiki/Getting-Started)
 Everything you need to know to get the project running locally on your machine.
 - Prerequisites (Node.js/Bun)
 - Installation
 - Running the development server
 
-### ⚙️ [Configuration & Content](Configuration-and-Content)
+### ⚙️ [Configuration & Content](https://github.com/Zyn-ic/portfolio-website/wiki/Configuration-&-Content)
 Learn how to make this portfolio your own without touching complex code.
 - Updating Personal Info (`about.json`)
 - Managing Projects (`projects.json`)
@@ -24,7 +24,7 @@ Guidelines for managing images and media assets.
 - Background Video/GIF Optimization
 - Recommended File Formats
 
-### ☁️ [Deployment](Deployment)
+### ☁️ [Deployment](https://github.com/Zyn-ic/portfolio-website/wiki/Deployment-Guide)
 Step-by-step guides for getting your site live.
 - Netlify (Recommended)
 - GitHub Pages
